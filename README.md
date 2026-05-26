@@ -108,4 +108,4 @@ Point the stable production URL at the new deployment:
 vercel alias set <deployment-url> araara.vercel.app
 ```
 
-The Vercel bundle excludes `node_modules/`, any leftover `vendor/` files, `assets/waifu.vrm`, local QR images, and `.tmp/`; the glasses runtime receives only the static app and baked runtime assets.
+The glasses runtime receives only the static app and baked runtime assets.
