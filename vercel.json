@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "src/server.js",
+      "use": "@vercel/node",
+      "config": {
+        "includeFiles": [
+          "src/index.html",
+          "src/styles.css",
+          "src/app.js",
+          "manifest.webmanifest",
+          "src/sw.js",
+          "assets/favicon.png",
+          "assets/idle/**",
+          "assets/audio/**",
+          "assets/lipsync/**"
+        ]
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "src/server.js"
+    }
+  ]
+}

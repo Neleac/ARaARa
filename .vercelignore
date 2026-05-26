@@ -1,0 +1,8 @@
+node_modules/
+.tmp/
+.git/
+vendor/
+assets/waifu.vrm
+assets/qr-test-on-device.png
+assets/qr-publish.png
+assets/waifu-angle-*.png
